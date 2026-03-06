@@ -42,3 +42,7 @@ The project includes visualizations to compare:
 - Platform-wise revenue
 - Category-wise sales performance
 - Overall sales trends
+
+## Author
+Shravani Thorat
+Aspiring Data Analyst | Python | MySQL | Power BI
